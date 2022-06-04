@@ -37,6 +37,7 @@ Derived Data Type | array, pointer, structure, union
 Enumeration Data Type | enum
 Void Data Type	| void
 
+**Void:** when void is used as a function return type, it indicates that the function does not return a value.
 
 
 
